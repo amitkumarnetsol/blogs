@@ -1,0 +1,93 @@
+<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="460" fill="#ffffff"/>
+
+  <text x="450" y="35" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Long-Term Memory: Extraction, Storage &amp; Retrieval</text>
+
+  <!-- Step 1: conversation -->
+  <rect x="40" y="70" width="160" height="60" rx="10" fill="#111827"/>
+  <text x="120" y="95" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">Conversation</text>
+  <text x="120" y="113" text-anchor="middle" font-size="11" fill="#d1d5db">(user + agent chat)</text>
+
+  <line x1="200" y1="100" x2="245" y2="100" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Step 2: extractor LLM -->
+  <rect x="250" y="70" width="170" height="60" rx="10" fill="#7c3aed"/>
+  <text x="335" y="95" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">Extractor LLM</text>
+  <text x="335" y="113" text-anchor="middle" font-size="11" fill="#ede9fe">pulls out key facts</text>
+
+  <line x1="420" y1="100" x2="465" y2="100" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Step 3: classify into 3 types -->
+  <text x="600" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Classified &amp; stored as:</text>
+
+  <rect x="470" y="80" width="150" height="50" rx="8" fill="#16a34a"/>
+  <text x="545" y="102" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">Factual Memory</text>
+  <text x="545" y="118" text-anchor="middle" font-size="10" fill="#dcfce7">key–value, overridable</text>
+
+  <rect x="470" y="140" width="150" height="50" rx="8" fill="#d97706"/>
+  <text x="545" y="162" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">Episodic Memory</text>
+  <text x="545" y="178" text-anchor="middle" font-size="10" fill="#fef3c7">past events, append-only</text>
+
+  <rect x="470" y="200" width="150" height="50" rx="8" fill="#0891b2"/>
+  <text x="545" y="222" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">Semantic Memory</text>
+  <text x="545" y="238" text-anchor="middle" font-size="10" fill="#cffafe">general knowledge</text>
+
+  <line x1="420" y1="105" x2="460" y2="105" stroke="#9ca3af" stroke-width="2"/>
+  <path d="M440,105 L460,105 L460,105" stroke="#9ca3af" fill="none"/>
+
+  <!-- connect extractor to all 3 -->
+  <line x1="440" y1="120" x2="470" y2="105" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="440" y1="120" x2="470" y2="165" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="440" y1="120" x2="470" y2="225" stroke="#9ca3af" stroke-width="1.5"/>
+
+  <!-- store -->
+  <line x1="620" y1="105" x2="665" y2="105" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="620" y1="165" x2="665" y2="140" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="620" y1="225" x2="665" y2="170" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="670" y="90" width="180" height="110" rx="10" fill="#1e293b"/>
+  <text x="760" y="115" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">Vector Database</text>
+  <text x="760" y="133" text-anchor="middle" font-size="11" fill="#cbd5e1">(memory store)</text>
+  <text x="760" y="153" text-anchor="middle" font-size="10" fill="#94a3b8">stores facts, events,</text>
+  <text x="760" y="168" text-anchor="middle" font-size="10" fill="#94a3b8">and knowledge as</text>
+  <text x="760" y="183" text-anchor="middle" font-size="10" fill="#94a3b8">searchable embeddings</text>
+
+  <!-- Retrieval path (bottom half) -->
+  <text x="450" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">Later: retrieving memory for a new question</text>
+
+  <rect x="40" y="300" width="180" height="55" rx="10" fill="#111827"/>
+  <text x="130" y="323" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">New user question</text>
+  <text x="130" y="340" text-anchor="middle" font-size="10" fill="#d1d5db">"What is my name?"</text>
+
+  <line x1="220" y1="327" x2="265" y2="327" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="270" y="300" width="190" height="55" rx="10" fill="#0891b2"/>
+  <text x="365" y="323" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">Similarity Search</text>
+  <text x="365" y="340" text-anchor="middle" font-size="10" fill="#cffafe">matches question to stored memories</text>
+
+  <line x1="460" y1="327" x2="505" y2="327" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="510" y="300" width="180" height="55" rx="10" fill="#16a34a"/>
+  <text x="600" y="323" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">Relevant memories</text>
+  <text x="600" y="340" text-anchor="middle" font-size="10" fill="#dcfce7">only what's needed, not everything</text>
+
+  <line x1="690" y1="327" x2="735" y2="327" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <rect x="740" y="300" width="120" height="55" rx="10" fill="#7c3aed"/>
+  <text x="800" y="323" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">LLM answer</text>
+  <text x="800" y="340" text-anchor="middle" font-size="10" fill="#ede9fe">with full context</text>
+
+  <!-- link store to search -->
+  <line x1="760" y1="200" x2="365" y2="300" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- explanation -->
+  <rect x="40" y="385" width="820" height="60" rx="12" fill="#eff6ff"/>
+  <text x="65" y="408" font-size="12.5" fill="#374151">Facts extracted from conversations are stored permanently. When a new question comes</text>
+  <text x="65" y="426" font-size="12.5" fill="#374151">in, the system searches the store for only the relevant pieces and adds them to the prompt — so the agent "remembers" even in a brand-new chat.</text>
+
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+</svg>

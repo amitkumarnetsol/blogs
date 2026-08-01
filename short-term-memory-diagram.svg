@@ -1,0 +1,63 @@
+<svg viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="340" fill="#ffffff"/>
+
+  <text x="450" y="35" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Short-Term Memory: The Sliding Context Window</text>
+
+  <!-- Message row -->
+  <text x="40" y="90" font-size="14" fill="#6b7280">Conversation messages (in order) →</text>
+
+  <!-- faded old messages -->
+  <g opacity="0.3">
+    <rect x="30" y="110" width="70" height="50" rx="8" fill="#9ca3af"/>
+    <text x="65" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 1</text>
+  </g>
+  <g opacity="0.3">
+    <rect x="115" y="110" width="70" height="50" rx="8" fill="#9ca3af"/>
+    <text x="150" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 2</text>
+  </g>
+  <g opacity="0.3">
+    <rect x="200" y="110" width="70" height="50" rx="8" fill="#9ca3af"/>
+    <text x="235" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 3</text>
+  </g>
+
+  <!-- arrow -->
+  <line x1="285" y1="135" x2="320" y2="135" stroke="#9ca3af" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- active window box -->
+  <rect x="330" y="95" width="430" height="90" rx="12" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="545" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">Context Window (fits in the model)</text>
+
+  <rect x="345" y="110" width="70" height="50" rx="8" fill="#2563eb"/>
+  <text x="380" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 4</text>
+
+  <rect x="430" y="110" width="70" height="50" rx="8" fill="#2563eb"/>
+  <text x="465" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 5</text>
+
+  <rect x="515" y="110" width="70" height="50" rx="8" fill="#2563eb"/>
+  <text x="550" y="140" text-anchor="middle" font-size="12" fill="#ffffff">Msg 6</text>
+
+  <rect x="600" y="110" width="140" height="50" rx="8" fill="#1d4ed8"/>
+  <text x="670" y="135" text-anchor="middle" font-size="12" fill="#ffffff">New message</text>
+  <text x="670" y="150" text-anchor="middle" font-size="12" fill="#ffffff">(just arrived)</text>
+
+  <!-- falling off message -->
+  <g>
+    <rect x="770" y="110" width="80" height="50" rx="8" fill="#f87171" opacity="0.85"/>
+    <text x="810" y="135" text-anchor="middle" font-size="11" fill="#ffffff">Oldest msg</text>
+    <text x="810" y="150" text-anchor="middle" font-size="11" fill="#ffffff">drops out</text>
+  </g>
+  <line x1="760" y1="135" x2="765" y2="135" stroke="#f87171" stroke-width="2"/>
+
+  <!-- explanation box -->
+  <rect x="60" y="215" width="780" height="95" rx="12" fill="#eff6ff"/>
+  <text x="90" y="245" font-size="14" fill="#1f2937" font-weight="700">How it works:</text>
+  <text x="90" y="268" font-size="13" fill="#374151">As new messages come in, the window "slides" forward. Old messages that no longer fit</text>
+  <text x="90" y="288" font-size="13" fill="#374151">are pushed out and forgotten. This is why an LLM can lose track of something you said</text>
+  <text x="90" y="308" font-size="13" fill="#374151">early in a long conversation — it has simply slid out of the window.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+</svg>
